@@ -1,7 +1,7 @@
 {
   "id": "obsync",
   "name": "ObSync",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "minAppVersion": "1.7.2",
   "description": "Live sync and co-editing for Obsidian with your own server.",
   "author": "Octom",
